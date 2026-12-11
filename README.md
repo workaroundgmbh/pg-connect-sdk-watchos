@@ -6,6 +6,8 @@ The **ProGlove ConnectSDKWatch** is a Swift SDK used to communicate with the Pro
 
 ** **BY USING THIS SDK YOU AGREE TO THE FOLLOWING [LICENSE TERMS](/LICENSE) AS DEFINED BY PROGLOVE.** **
 
+Patents: https://proglove.com/ip/
+
 ## Requirements
 
 The ConnectSDK for Swift supports the following:
